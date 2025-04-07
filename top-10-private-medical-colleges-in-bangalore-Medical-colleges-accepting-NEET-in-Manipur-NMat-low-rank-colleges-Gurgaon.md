@@ -1,9 +1,9 @@
-Welcome to the pathshalAHUB wiki!
 Confused About College? Here's Your Easy Guide to the Best Medical & MBA Options in India
 Hey there!
 Are you stuck on what’s next?
 Phase after NEET or NMAT, don’t worry — you're not alone. Choosing the right college can feel overwhelming, especially when there are so many options in different parts of India. But the good news is that we’re here to simplify it for you.
 Let’s talk about some great places to study: Bangalore, Manipur, and Gurgaon. Whether you’re dreaming of being a doctor or stepping into the world of business, we’ve covered you with the top 10 private medical colleges in Bangalore, medical colleges accepting NEET in Manipur, and NMAT low-rank colleges in Gurgaon.
+
 Top 10 Private Medical Colleges in Bangalore
 Bangalore isn’t just India’s Silicon Valley — it’s also home to some fantastic medical colleges. If you’re aiming for MBBS or postgrad medicine, check out these top private picks:
 St. John’s Medical College
